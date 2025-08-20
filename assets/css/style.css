@@ -12,8 +12,10 @@ body {
     border-bottom: 1px solid #ccc;
 }
 
-.header img {
-    margin-right: 20px;
+#logo {
+  margin-right: 20px;
+  width: 50px;
+  height: 50px;
 }
 
 .header h1 {
@@ -26,6 +28,22 @@ body {
     display: flex;
     justify-content: space-between;
     padding: 20px;
+}
+.main-content {
+  margin-right: 0px;
+}
+
+.img-tabela {
+  display: flex;
+  justify-content: center;   /* Centraliza no meio da tela */
+  align-items: center;       /* Centraliza verticalmente */
+  gap: 20px;                 /* Espaço entre imagem e tabela */
+  margin: 20px 0;
+}
+
+.img-tabela img {
+  display: block;
+  margin: 0 auto;
 }
 
 .sidebar, .anchors {
@@ -51,7 +69,7 @@ body {
 
 .sidebar a, .anchors a {
     text-decoration: none;
-    color: #007bff;
+    color: #003366;
     display: block;
     padding: 5px 0;
 }
@@ -68,11 +86,12 @@ body {
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
 
-.main-content h2 {
+.main-content h1 {
     color: #333;
     border-bottom: 1px solid #eee;
     padding-bottom: 10px;
     margin-top: 0;
+    text-align:center
 }
 
 .main-content figure {
